@@ -8,7 +8,7 @@
       name="description"
       content="Official Executive Portfolio of Dr. Ahmed Rashid — Senior Director across Real Estate, Sovereign Assets, Banking & Hospitality. Head of Emirati Unit (International & Domestic)."
     />
-    <meta name="theme-color" content="#0A0F1D" />
+    <meta name="theme-color" content="var(--dark-bg)" />
     <meta name="robots" content="index, follow" />
 
     <!-- Open Graph / Social Meta -->
@@ -208,13 +208,13 @@
     <div class="editorial-drawer" id="editorialDrawer">
       <div class="drawer-container">
         <div class="drawer-header">
-          <div class="brand-emblem" style="color: #ffffff">
+          <div class="brand-emblem" style="color: var(--text-dark-h)">
             <svg class="crest-icon" viewBox="0 0 100 100">
               <circle
                 cx="50"
                 cy="50"
                 r="46"
-                stroke="#C5A880"
+                stroke="var(--accent)"
                 stroke-width="2"
                 fill="none"
               />
@@ -223,7 +223,7 @@
                 y="66"
                 font-family="'Newsreader', serif"
                 font-size="28"
-                fill="#C5A880"
+                fill="var(--accent)"
                 text-anchor="middle"
               >
                 AR
@@ -232,13 +232,13 @@
             <div class="brand-title-group">
               <span
                 class="brand-name font-serif"
-                style="color: #ffffff"
+                style="color: var(--text-dark-h)"
                 data-i18n="quote_author"
                 >Dr. Ahmed Rashid</span
               >
               <span
                 class="brand-subtitle"
-                style="color: #c5a880"
+                style="color: var(--accent)"
                 data-i18n="brand_sub"
                 >Executive Office & National Hub</span
               >
@@ -282,7 +282,10 @@
               >
             </li>
             <li>
-              <a href="#buyer-code" class="drawer-link" style="color: #c5a880"
+              <a
+                href="#buyer-code"
+                class="drawer-link"
+                style="color: var(--accent)"
                 ><span class="num">05</span>
                 <span data-i18n="drawer_nav_book">BUYER CODE (Book)</span></a
               >
@@ -833,7 +836,11 @@
             <a
               href="#contact"
               class="btn-primary"
-              style="background: #c5a880; color: #0a0f1d; border-color: #c5a880"
+              style="
+                background: var(--accent);
+                color: var(--dark-bg);
+                border-color: var(--accent);
+              "
               data-i18n="btn_inquiries"
               >Official Inquiries</a
             >
@@ -845,14 +852,14 @@
                 cx="50"
                 cy="50"
                 r="46"
-                stroke="#C5A880"
+                stroke="var(--accent)"
                 stroke-width="2"
                 fill="none"
               />
               <polygon
                 points="50,15 62,38 86,42 68,59 73,83 50,70 27,83 32,59 14,42 38,38"
                 fill="none"
-                stroke="#C5A880"
+                stroke="var(--accent)"
                 stroke-width="2"
               />
               <text
@@ -860,7 +867,7 @@
                 y="55"
                 font-family="'Newsreader', serif"
                 font-size="20"
-                fill="#C5A880"
+                fill="var(--accent)"
                 text-anchor="middle"
               >
                 UAE
@@ -869,7 +876,11 @@
 
             <h3
               class="font-serif"
-              style="font-size: 1.5rem; margin-bottom: 2rem; color: #ffffff"
+              style="
+                font-size: 1.5rem;
+                margin-bottom: 2rem;
+                color: var(--text-dark-h);
+              "
               data-i18n="hub_box_title"
             >
               Sovereign Trust & National Reach
@@ -933,7 +944,7 @@
             <h2 class="book-main-title">
               <span data-i18n="buyer_title_prefix">BUYER</span>
               <em
-                style="color: #c5a880; font-style: normal"
+                style="color: var(--accent); font-style: normal"
                 data-i18n="buyer_title_suffix"
                 >CODE</em
               >
@@ -1013,9 +1024,9 @@
               <button
                 class="btn-primary"
                 style="
-                  background: #c5a880;
-                  color: #0a0f1d;
-                  border-color: #c5a880;
+                  background: var(--accent);
+                  color: var(--dark-bg);
+                  border-color: var(--accent);
                 "
                 onclick="openModal('bookModal')"
                 data-i18n="btn_pre_register"
@@ -1025,7 +1036,10 @@
               <a
                 href="#contact"
                 class="btn-outline"
-                style="border-color: rgba(255, 255, 255, 0.25); color: #ffffff"
+                style="
+                  border-color: rgba(242, 234, 224, 0.2);
+                  color: var(--text-dark-h);
+                "
                 data-i18n="btn_inquiries"
                 >Official Inquiries</a
               >
@@ -1261,32 +1275,6 @@
             </p>
 
             <div class="contact-channels">
-              <div class="channel-item">
-                <div class="channel-icon">
-                  <svg
-                    width="20"
-                    height="20"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  >
-                    <path
-                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
-                    ></path>
-                    <circle cx="12" cy="10" r="3"></circle>
-                  </svg>
-                </div>
-                <div>
-                  <span class="channel-label" data-i18n="channel_hq_label"
-                    >Executive Headquarters</span
-                  >
-                  <p class="channel-val" data-i18n="channel_hq_val">
-                    Dubai & Abu Dhabi, United Arab Emirates
-                  </p>
-                </div>
-              </div>
-
               <a
                 href="https://www.linkedin.com/in/dr-ahmed-rashid-286a97152"
                 target="_blank"
@@ -1382,11 +1370,11 @@
               style="
                 display: none;
                 background: rgba(197, 168, 128, 0.12);
-                border: 1px solid #c5a880;
+                border: 1px solid var(--accent);
                 padding: 1.25rem;
                 border-radius: 4px;
                 margin-bottom: 1.5rem;
-                color: #c5a880;
+                color: var(--accent);
                 font-size: 0.9rem;
               "
               data-i18n="form_success"
@@ -1473,7 +1461,7 @@
             class="btn-outline"
             style="
               border-color: rgba(255, 255, 255, 0.2);
-              color: #ffffff;
+              color: var(--text-dark-h);
               font-size: 0.7rem;
             "
             data-i18n="footer_return_top"
