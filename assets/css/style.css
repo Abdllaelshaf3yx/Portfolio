@@ -1348,9 +1348,16 @@ html[dir="rtl"] .timeline-item:nth-child(even)::after {
 
 .book-showcase-grid {
   display: grid;
-  grid-template-columns: 1.15fr 1fr;
+  grid-template-columns: 0.9fr 1.25fr;
   gap: 4.5rem;
   align-items: center;
+}
+
+.book-visual-single {
+  max-width: 440px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
 }
 
 .book-visual-duo {
