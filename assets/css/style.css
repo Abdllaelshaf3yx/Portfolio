@@ -2543,15 +2543,6 @@ body.modal-open {
   }
 }
 
-/* Gallery Framing Polish */
-.gallery-card:nth-child(1) .gallery-img {
-  object-position: 50% 12% !important;
-}
-
-.gallery-card:nth-child(6) .gallery-img {
-  object-position: 50% 18% !important;
-}
-
 /* ==========================================================================
    Refined Featured LinkedIn Channel Item & Book Eyebrow Row
    ========================================================================== */
