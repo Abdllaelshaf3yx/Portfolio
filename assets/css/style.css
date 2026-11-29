@@ -26,7 +26,7 @@
   --color-navy-border: rgba(255, 255, 255, 0.08);
 
   --font-serif: 'Newsreader', 'Cormorant Garamond', 'Amiri', Georgia, serif;
-  --font-sans: 'Plus Jakarta Sans', 'Alexandria', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans:  'Inter', 'Alexandria', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   
   --container-max: 1360px;
   --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
@@ -60,9 +60,14 @@ body {
 }
 
 /* RTL Support */
-[dir="rtl"] {
-  font-family: 'Alexandria', var(--font-sans);
+html[dir="rtl"],
+html[dir="rtl"] body {
+  font-family: 'Alexandria', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
   text-align: right;
+}
+
+html[dir="rtl"] * {
+  letter-spacing: 0 !important;
 }
 
 [dir="rtl"] .font-serif {
@@ -1024,9 +1029,11 @@ html.drawer-open {
    ========================================================================== */
 .national-hub-section {
   padding: 100px 0;
-  background: var(--color-navy-dark);
-  color: #FFFFFF;
+  background: #F3EFE6;
+  color: var(--color-text-main);
   position: relative;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .national-hub-grid {
@@ -1037,11 +1044,11 @@ html.drawer-open {
 }
 
 .national-hub-content .eyebrow {
-  color: #C5A880;
+  color: var(--color-gold);
 }
 
 .national-hub-content .eyebrow::before {
-  background: #C5A880;
+  background: var(--color-gold);
 }
 
 .national-hub-title {
@@ -1050,17 +1057,17 @@ html.drawer-open {
   font-weight: 300;
   line-height: 1.2;
   margin-bottom: 1.5rem;
-  color: #FFFFFF;
+  color: var(--color-text-main);
 }
 
 .national-hub-title em {
   font-style: italic;
-  color: #C5A880;
+  color: var(--color-gold);
 }
 
 .national-hub-text {
   font-size: 1rem;
-  color: #A0AEC0;
+  color: var(--color-text-muted);
   line-height: 1.75;
   margin-bottom: 2rem;
 }
@@ -1083,27 +1090,29 @@ html.drawer-open {
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: rgba(197, 168, 128, 0.15);
-  border: 1px solid #C5A880;
+  background: rgba(164, 129, 67, 0.12);
+  border: 1px solid var(--color-gold);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #C5A880;
+  color: var(--color-gold);
   flex-shrink: 0;
   font-size: 0.75rem;
 }
 
 .hub-point-text {
   font-size: 0.95rem;
-  color: #E2E8F0;
+  color: var(--color-text-main);
 }
 
 .hub-visual-box {
-  background: var(--color-navy-surface);
-  border: 1px solid var(--color-navy-border);
+  background: var(--color-navy-dark);
+  border: 1px solid rgba(164, 129, 67, 0.25);
   padding: 3rem;
   border-radius: 4px;
   position: relative;
+  color: #FFFFFF;
+  box-shadow: 0 25px 60px -15px rgba(10, 15, 29, 0.2);
 }
 
 .hub-emblem-large {
@@ -2441,4 +2450,36 @@ body.modal-open {
 [dir="rtl"] .verified-channel-badge {
   font-family: 'Alexandria', sans-serif !important;
   font-size: 0.65rem;
+}
+
+/* Form Actions Row & WhatsApp Direct Button */
+.form-actions-row {
+  display: flex;
+  align-items: stretch;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.form-submit-btn {
+  flex: 1;
+}
+
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  min-width: 50px;
+  background: #25D366;
+  color: #FFFFFF;
+  border-radius: 3px;
+  text-decoration: none;
+  transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.22);
+}
+
+.btn-whatsapp:hover {
+  background: #1EB954;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(37, 211, 102, 0.32);
 }

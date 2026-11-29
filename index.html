@@ -27,7 +27,7 @@
   <!-- Google Fonts: Editorial Serif + Crisp Modern Sans + Arabic Imperial Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -676,49 +676,36 @@
 
         <!-- Inquiry Form -->
         <div class="executive-form">
-          <h3 class="font-serif" style="font-size: 1.5rem; margin-bottom: 2rem;" data-i18n="form_title">Direct Diplomatic / Executive Inquiry</h3>
+          <h3 class="font-serif" style="font-size: 1.5rem; margin-bottom: 1.75rem;" data-i18n="form_title">Request a Call Back</h3>
           
           <div id="formSuccessAlert" style="display: none; background: #F7F3EB; border: 1px solid #A48143; padding: 1.25rem; border-radius: 4px; margin-bottom: 1.5rem; color: #8D6D35; font-size: 0.9rem;" data-i18n="form_success">
-            Your executive communication has been securely transmitted to the Office of Dr. Ahmed Rashid. Our protocol liaison will review and respond promptly.
+            Received. Dr. Ahmed Rashid's office will contact you shortly.
           </div>
 
           <form id="executiveContactForm" action="https://formsubmit.co/ah.rashid777@gmail.com" method="POST">
             <!-- FormSubmit Configuration -->
-            <input type="hidden" name="_subject" value="[Executive Office] New Strategic Inquiry from Portfolio">
+            <input type="hidden" name="_subject" value="New Contact Request — Dr. Ahmed Rashid">
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_template" value="table">
             
             <div class="form-group">
-              <label class="form-label" data-i18n="lbl_name">Full Name & Official Title</label>
-              <input type="text" name="name" class="form-input" required data-i18n-placeholder="ph_name" placeholder="e.g. H.E. / Sheikh / Eng. / Dr.">
+              <label class="form-label" for="contactName" data-i18n="lbl_name">Name</label>
+              <input type="text" id="contactName" name="name" class="form-input" required data-i18n-placeholder="ph_name" placeholder="Your full name">
             </div>
 
             <div class="form-group">
-              <label class="form-label" data-i18n="lbl_org">Organization / Sovereign Entity / Company</label>
-              <input type="text" name="organization" class="form-input" required data-i18n-placeholder="ph_org" placeholder="e.g. Ministry / Sovereign Wealth Fund / Family Office">
+              <label class="form-label" for="contactPhone" data-i18n="lbl_phone">Mobile Number</label>
+              <input type="tel" id="contactPhone" name="phone" class="form-input" required dir="ltr" data-i18n-placeholder="ph_phone" placeholder="+971 50 000 0000">
             </div>
 
-            <div class="form-group">
-              <label class="form-label" data-i18n="lbl_email">Official Business Email</label>
-              <input type="email" name="email" class="form-input" required data-i18n-placeholder="ph_email" placeholder="name@organization.com">
+            <div class="form-actions-row">
+              <button type="submit" class="btn-primary form-submit-btn" data-i18n="btn_submit">Send Request</button>
+              <a href="https://wa.me/" id="whatsappDirectBtn" target="_blank" rel="noopener noreferrer" class="btn-whatsapp" aria-label="WhatsApp" title="WhatsApp">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-.984-.328-1.688-.641-2.969-1.281-4.906-4.266-5.047-4.453-.141-.188-1.203-1.594-1.203-3.047s.766-2.172 1.031-2.469c.266-.297.594-.375.797-.375.203 0 .391.016.563.016.172 0 .406-.063.641.5.25.594.844 2.047.906 2.188.078.141.125.313.031.5-.094.188-.141.313-.281.484-.141.172-.297.375-.422.5-.141.141-.297.297-.125.594.172.297.766 1.266 1.641 2.047 1.125 1 2.078 1.313 2.375 1.453.297.141.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.391-.25.656-.156.266.094 1.688.797 1.984.938.297.141.484.219.563.344.078.125.078.719-.172 1.422z"/>
+                </svg>
+              </a>
             </div>
-
-            <div class="form-group">
-              <label class="form-label" data-i18n="lbl_topic">Nature of Engagement</label>
-              <select name="topic" class="form-select">
-                <option data-i18n="opt_advisory">Strategic Advisory & Real Estate Portfolio Consultation</option>
-                <option data-i18n="opt_partnership">Institutional / Sovereign Alliance</option>
-                <option data-i18n="opt_speaking">Keynote Address & Summit Speaking</option>
-                <option data-i18n="opt_media">Media Interview & Official Commentary</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" data-i18n="lbl_message">Executive Summary of Inquiry</label>
-              <textarea name="message" class="form-textarea" rows="4" required data-i18n-placeholder="ph_msg" placeholder="Please outline the high-level scope of the proposed mandate or inquiry..."></textarea>
-            </div>
-
-            <button type="submit" class="btn-primary" style="width: 100%;" data-i18n="btn_submit">Transmit Official Inquiry</button>
           </form>
         </div>
       </div>
