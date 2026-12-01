@@ -19,17 +19,17 @@ const i18n = {
     btn_inquiries: "Inquire",
     btn_dossier: "Official Dossier",
 
-    badge_ministerial: "Executive Leadership • UAE",
+    badge_ministerial: "Real Estate & Investment Leadership • UAE",
     hero_title_prefix: "Dr. Ahmed",
     hero_title_suffix: "Rashid",
     hero_subhead:
-      "28+ years leading Real Estate, Banking, and Sovereign Deals in the UAE. Head of National Hub at PSI.",
+      "30+ years leading UAE real estate operations, investment coordination, and banking. Head of PSI National Hub—bridging developers, regulators, and global investors.",
 
     metric_years: "Years Experience",
     metric_vol_prefix: "AED ",
     metric_vol_suffix: "B+",
     metric_volume: "Closed Deals",
-    metric_alliances: "VIP & Institutional Portfolios",
+    metric_alliances: "Investors & Partners",
     metric_rank_val: "Top 1%",
     metric_rank: "Developer Rank",
 
@@ -39,86 +39,87 @@ const i18n = {
     // Philosophy
     eyebrow_doctrine: "Leadership Doctrine",
     philosophy_quote:
-      "“Real leadership isn’t measured by volume alone—it’s built on trust, clear execution, and lasting impact.”",
+      "“Real estate is more than property transactions—it drives foreign investment, institutional confidence, and long-term economic value.”",
     quote_author: "Dr. Ahmed Rashid",
-    quote_author_sub: "Senior Director & Strategic Advisor",
+    quote_author_sub: "Head of PSI National Hub • Real Estate & Investment Strategist",
 
-    triad_1_num: "01 / Vision",
-    triad_1_title: "National Alignment",
+    triad_1_num: "01 / Public-Private Synergy",
+    triad_1_title: "Bridging Institutions & Capital",
     triad_1_desc:
-      "Connecting UAE urban growth with private and sovereign capital.",
+      "Connecting government objectives, major developers, and private capital to power sustainable UAE growth.",
 
-    triad_2_num: "02 / Precision",
-    triad_2_title: "Capital Discipline",
+    triad_2_num: "02 / Governance & Precision",
+    triad_2_title: "Compliance & Operational Rigor",
     triad_2_desc:
-      "Combining medical-grade rigor with 25+ years of banking acumen to protect and grow assets.",
+      "30 years of banking discipline, KYC, licensing, and financial tracking to build transparent, resilient deals.",
 
-    triad_3_num: "03 / People",
-    triad_3_title: "Building Leaders",
+    triad_3_num: "03 / Partnerships & Impact",
+    triad_3_title: "Stakeholder Execution",
     triad_3_desc:
-      "Empowering rising UAE talent to lead with clarity, speed, and integrity.",
+      "Turning complex priorities and tight deadlines into measurable value across investors, brokers, and teams.",
 
     // Domains
     eyebrow_domains: "Core Expertise",
     domains_title_prefix: "Industries",
     domains_title_suffix: "Led & Scaled",
     domains_lead:
-      "28+ years driving growth across Real Estate, Sovereign Assets, Banking, and Hospitality.",
+      "30+ years driving growth across UAE real estate operations, investment coordination, structured banking, and corporate administration.",
 
     // Domain Partner Tags
     tag_d1_1: "Emaar",
     tag_d1_2: "Aldar",
     tag_d1_3: "Nakheel",
-    tag_d1_4: "Sobha Realty",
-    tag_d1_5: "Dubai Holding",
-    tag_d2_1: "Family Offices",
-    tag_d2_2: "Institutional Capital",
-    tag_d2_3: "Sovereign Funds",
-    tag_d2_4: "Private Wealth",
+    tag_d1_4: "Bloom Properties",
+    tag_d1_5: "Manazel",
+    tag_d2_1: "Investor Relations",
+    tag_d2_2: "Resale & Leasing",
+    tag_d2_3: "Developer Alliances",
+    tag_d2_4: "Global Capital",
     tag_d3_1: "Emirates NBD",
     tag_d3_2: "United Arab Bank (UAB)",
-    tag_d3_3: "Islamic Banking",
-    tag_d3_4: "SADARA Wealth",
-    tag_d4_1: "Branded Residences",
-    tag_d4_2: "Luxury Resorts",
-    tag_d4_3: "Prime Retail",
-    tag_d4_4: "Master Communities",
-    dom1_title: "Real Estate & Master Developments",
+    tag_d3_3: "KYC & Compliance",
+    tag_d3_4: "Financial Control",
+    tag_d4_1: "Gov Platform Liaison",
+    tag_d4_2: "Corporate Admin",
+    tag_d4_3: "Vendor Onboarding",
+    tag_d4_4: "The Metropolitan",
+    dom1_title: "Real Estate Operations & Deals",
     dom1_desc:
-      "Leading multi-billion dirham deals and flagship launches with Emaar, Aldar, Bloom, Manazel, and Binghatti.",
+      "Leading primary sales, resale, leasing, and multi-billion launches with Emaar, Aldar, Nakheel, Bloom, and Manazel.",
 
-    dom2_title: "Sovereign & Family Office Assets",
+    dom2_title: "Investment & Partner Alliances",
     dom2_desc:
-      "Advising top Emirati family offices and global institutions on asset allocation and wealth preservation.",
+      "Connecting family offices, global investors, brokerage networks, and marketing partners to sustainable UAE opportunities.",
 
-    dom3_title: "Banking & Structured Finance",
+    dom3_title: "Banking, Compliance & Finance",
     dom3_desc:
-      "20+ years in senior banking—leading 750+ staff at Emirates NBD and 10 years heading Islamic & Retail Banking at UAB.",
+      "30 years including 750+ staff at Emirates NBD & 10 years at UAB—backed by KYC, licensing, and financial tracking.",
 
-    dom4_title: "Luxury Hospitality & Destinations",
+    dom4_title: "Corporate Admin & Gov Liaison",
     dom4_desc:
-      "Hospitality roots at The Metropolitan Hotel, evolving into branded residences and premier lifestyle hubs.",
+      "From government relations at The Metropolitan Hotel to vendor onboarding, documentation, and corporate admin at Manazel & kydzzo.",
 
     // National Hub
     eyebrow_hub: "National Hub",
     hub_title_prefix: "The Emirati Unit",
     hub_title_suffix: "Command",
     hub_text:
-      "At PSI, Dr. Ahmed Rashid connects Emirati investors, family offices, and global capital directly with the UAE’s top developers.",
+      "At PSI, Dr. Ahmed Rashid bridges UAE regulatory platforms, top developers, and local & international investors with transparent execution.",
     hub_p1:
-      "Direct advisory for UAE families and national investment entities.",
+      "Coordinating licensing, documentation, and compliant property transactions.",
     hub_p2:
-      "Guiding international delegations entering the UAE property market.",
-    hub_p3: "Active leadership in national Emiratisation and industry summits.",
+      "Facilitating local and international investor entry into UAE real estate.",
+    hub_p3:
+      "Strengthening public-private sector, developer, and broker partnerships.",
     hub_box_title: "Proven Track Record",
-    hub_stat_1_val: "+28",
-    hub_stat_1_lbl: "Years of Executive Trust",
+    hub_stat_1_val: "+30",
+    hub_stat_1_lbl: "Years of UAE Leadership",
     hub_stat_2_val: "Tier 1",
-    hub_stat_2_lbl: "Top Developer Partner",
+    hub_stat_2_lbl: "Developer & Investor Bridge",
 
     // Timeline (Exact LinkedIn Career Chronicles)
     eyebrow_timeline: "Chronological Milestones",
-    timeline_title_prefix: "A 28-Year Legacy of",
+    timeline_title_prefix: "A 30-Year Legacy of",
     timeline_title_suffix: "Executive Excellence",
     t1_period: "1990 — 1997",
     t1_role: "Bachelor's Degree in Dentistry (Carol Davila University)",
@@ -167,10 +168,12 @@ const i18n = {
 
     // Book Section: BUYER CODE (Coming Soon)
     eyebrow_book: "New Book • Forthcoming",
+    badge_coming_soon: "Winter 2026",
     buyer_title_prefix: "BUYER",
     buyer_title_suffix: "CODE",
     book_title_prefix: "BUYER",
     book_title_suffix: "CODE",
+    book_sub: "The Psychological System Behind Every Yes.",
 
     book_author_tag:
       "Dr. Ahmed Rashid | Sales Strategist & Real Estate Advisor",
@@ -220,7 +223,7 @@ const i18n = {
     contact_title_prefix: "Get in",
     contact_title_suffix: "Touch",
     contact_lead:
-      "Connect directly with Dr. Ahmed Rashid’s office for advisory, partnerships, or speaking.",
+      "Connect directly with Dr. Ahmed Rashid’s office for investment coordination, developer partnerships, or advisory.",
     channel_linkedin_label: "LinkedIn",
     channel_linkedin_val: "Dr. Ahmed Rashid • Official Profile",
     channel_direct_label: "Direct Email",
@@ -236,7 +239,7 @@ const i18n = {
     badge_verified_network: "Executive Network • LinkedIn",
     badge_verified_tag: "Verified",
     footer_mandate:
-      "Office of Dr. Ahmed Rashid — Real Estate, Capital & National Hub",
+      "Office of Dr. Ahmed Rashid — Real Estate Operations, Investment & National Hub",
     footer_rights: "© 2026 Dr. Ahmed Rashid. All rights reserved.",
     footer_privacy: "Confidentiality & Protocol",
     footer_return_top: "↑ Top",
@@ -250,7 +253,7 @@ const i18n = {
     modal_book_quote:
       "“Buyers don’t say what they think. Elite closers read the code.”",
     modal_book_desc:
-      "Distilled from 28+ years of high-stakes deals across Real Estate and Banking—Dr. Ahmed Rashid reveals the psychological framework behind multi-million-dollar decisions.",
+      "Distilled from 30+ years of high-stakes deals across Real Estate and Banking—Dr. Ahmed Rashid reveals the psychological framework behind multi-million-dollar decisions.",
     modal_codes_title: "The Five Codes:",
     modal_c1: "Decode the Buyer's Mind",
     modal_c2: "Eliminate Hidden Objections",
@@ -261,13 +264,13 @@ const i18n = {
     // Dossier Modal
     dossier_badge: "Executive Bio",
     dossier_subtitle:
-      "Senior Director | Head of Emirati Unit | Strategic Advisor",
+      "Head of PSI National Hub | Real Estate Operations & Investment Strategist",
     dossier_p1:
-      "With 28+ years leading Real Estate, Sovereign Assets, Banking, and Hospitality in the UAE, Dr. Ahmed Rashid is a trusted strategist in high-value dealmaking and capital growth.",
+      "With 30+ years across UAE real estate operations, investment coordination, banking, and corporate administration, Dr. Ahmed Rashid bridges public institutions, developers, and global investors.",
     dossier_p2:
-      "A Dentistry graduate from Carol Davila University (Bucharest, 1990–1997), he brings diagnostic precision to leadership—spanning The Metropolitan Hotel (1998–2001), Emirates NBD (2001–2006, 750+ staff), Manazel (2007–2009), Bloom Properties (2009–2010, AED 2B+ portfolio), United Arab Bank (2013–2022), Roads Link (2022–2024), and kydzzo (2023–2024).",
+      "A Dentistry graduate from Carol Davila University (Bucharest, 1990–1997), his track record spans government liaison at The Metropolitan Hotel (1998–2001), 750+ staff at Emirates NBD (2001–2006), Manazel (2007–2009), Bloom Properties (2009–2010, AED 2B+ portfolio), United Arab Bank (2013–2022), Roads Link (2022–2024), and kydzzo (2023–2024).",
     dossier_p3:
-      "Now Head of the PSI National Hub, he connects Emirati families and global capital with top UAE developers—Emaar, Aldar, Nakheel, Sobha, and Binghatti.",
+      "Today as Head of the PSI National Hub, he strengthens investor confidence through compliant property transactions, KYC/licensing governance, and strategic developer alliances with Emaar, Aldar, Nakheel, Sobha, and Binghatti.",
     btn_request_cv: "Request Full Bio",
     ph_name: "Your full name",
     ph_phone: "+971 50 000 0000",
@@ -288,17 +291,17 @@ const i18n = {
     btn_inquiries: "تواصل رسمي",
     btn_dossier: "السيرة الرسمية",
 
-    badge_ministerial: "قيادة استراتيجية • الإمارات",
+    badge_ministerial: "القيادة العقارية والاستثمارية • الإمارات",
     hero_title_prefix: "د. أحمد",
     hero_title_suffix: "راشد",
     hero_subhead:
-      "خبرة تتجاوز 28 عاماً في قيادة الصفقات العقارية والمصرفية الكبرى في الإمارات. رئيس الوحدة الوطنية في PSI.",
+      "خبرة 30+ عاماً في قيادة العمليات العقارية وتنسيق الاستثمارات والقطاع المصرفي في الإمارات. رئيس الوحدة الوطنية في PSI.",
 
     metric_years: "عاماً من الخبرة",
     metric_vol_prefix: "+",
     metric_vol_suffix: " مليار",
     metric_volume: "درهم صفقات منجزة",
-    metric_alliances: "محفظة استثمارية نخبوية",
+    metric_alliances: "مستثمر وشريك استراتيجي",
     metric_rank_val: "نخبة 1%",
     metric_rank: "تصنيف كبار المطورين",
 
@@ -308,82 +311,82 @@ const i18n = {
     // Philosophy
     eyebrow_doctrine: "النهج القيادي",
     philosophy_quote:
-      "«القيادة الحقيقية لا تُقاس بحجم الصفقات فقط، بل بالثقة التي نبنيها والأثر الذي يدوم.»",
+      "«العقار ليس مجرد صفقات، بل محرك رئيسي للاستثمار الأجنبي وثقة المستثمرين والنمو الاقتصادي المستدام.»",
     quote_author: "د. أحمد راشد",
-    quote_author_sub: "المدير التنفيذي الأول والمستشار الاستراتيجي",
+    quote_author_sub: "رئيس الوحدة الوطنية في PSI • استراتيجي العقار والاستثمار",
 
-    triad_1_num: "01 / الرؤية",
-    triad_1_title: "التوافق الوطني",
-    triad_1_desc: "ربط النمو العمراني للدولة برأس المال السيادي والخاص.",
+    triad_1_num: "01 / التكامل المؤسسي",
+    triad_1_title: "جسر القطاعين العام والخاص",
+    triad_1_desc: "مواءمة الأطر التنظيمية مع المطورين ورأس المال الدولي لدعم التنويع الاقتصادي ونمو الدولة.",
 
-    triad_2_num: "02 / الدقة",
-    triad_2_title: "انضباط رأس المال",
+    triad_2_num: "02 / الحوكمة والانضباط",
+    triad_2_title: "الامتثال والكفاءة التشغيلية",
     triad_2_desc:
-      "دقة تشخيصية وخبرة مصرفية تمتد لـ 25 عاماً لحماية الاستثمارات وتنميتها.",
+      "توظيف 30 عاماً من الخبرة المصرفية والامتثال والـ KYC والتدقيق المالي لبناء بيئة استثمارية موثوقة.",
 
-    triad_3_num: "03 / الكفاءات",
-    triad_3_title: "صناعة القادة",
-    triad_3_desc: "تمكين الكفاءات الإماراتية للقيادة بوضوح واحترافية.",
+    triad_3_num: "03 / الشراكات والأثر",
+    triad_3_title: "قيادة الشراكات والنتائج",
+    triad_3_desc: "تحويل التحديات والأولويات المتعددة إلى قيمة ملموسة عبر تنسيق احترافي مع المطورين والشركاء.",
 
     // Domains
     eyebrow_domains: "مجالات الخبرة",
     domains_title_prefix: "قطاعات",
     domains_title_suffix: "التأثير والنمو",
     domains_lead:
-      "28 عاماً من القيادة في العقارات، الأصول السيادية، البنوك، والضيافة.",
+      "30+ عاماً من القيادة في العمليات العقارية، تنسيق الاستثمارات، البنوك، والإدارة المؤسسية في الإمارات.",
 
     // Domain Partner Tags
     tag_d1_1: "إعمار",
     tag_d1_2: "الدار",
     tag_d1_3: "نخيل",
-    tag_d1_4: "شوبا",
-    tag_d1_5: "دبي القابضة",
-    tag_d2_1: "المكاتب العائلية",
-    tag_d2_2: "رأس المال المؤسسي",
-    tag_d2_3: "الصناديق السيادية",
-    tag_d2_4: "الثروات الخاصة",
+    tag_d1_4: "بلووم العقارية",
+    tag_d1_5: "منازل",
+    tag_d2_1: "علاقات المستثمرين",
+    tag_d2_2: "إعادة البيع والتأجير",
+    tag_d2_3: "تحالفات المطورين",
+    tag_d2_4: "الاستثمار الدولي",
     tag_d3_1: "بنك الإمارات دبي الوطني",
     tag_d3_2: "البنك العربي المتحد",
-    tag_d3_3: "الصيرفة الإسلامية",
-    tag_d3_4: "إدارة ثروات صدارة",
-    tag_d4_1: "المساكن الفندقية",
-    tag_d4_2: "المنتجعات الفاخرة",
-    tag_d4_3: "وجهات التجزئة",
-    tag_d4_4: "المجتمعات المتكاملة",
-    dom1_title: "العقارات والمشاريع الكبرى",
+    tag_d3_3: "الامتثال و KYC",
+    tag_d3_4: "الرقابة المالية",
+    tag_d4_1: "المنصات الحكومية",
+    tag_d4_2: "الإدارة المؤسسية",
+    tag_d4_3: "تأهيل الموردين",
+    tag_d4_4: "فندق المتروبوليتان",
+    dom1_title: "العمليات العقارية وحسم الصفقات",
     dom1_desc:
-      "قيادة صفقات بمليارات الدراهم مع إعمار، الدار، بلووم، منازل، وشوبا، وبن غاطي.",
+      "قيادة المبيعات الأولية وإعادة البيع والتأجير والإطلاقات الكبرى مع إعمار، الدار، نخيل، بلووم، ومنازل.",
 
-    dom2_title: "الأصول السيادية والمكاتب العائلية",
+    dom2_title: "تنسيق الاستثمارات وتحالفات الشركاء",
     dom2_desc:
-      "استشارات استراتيجية للمكاتب العائلية والمؤسسات لحوكمة وتنمية الثروات.",
+      "ربط المكاتب العائلية والمستثمرين الدوليين وشبكات الوساطة وشركاء التسويق بفرص استثمارية مستدامة.",
 
-    dom3_title: "البنوك والتمويل المهيكل",
+    dom3_title: "البنوك والحوكمة والامتثال المالي",
     dom3_desc:
-      "أكثر من 20 عاماً في القيادة المصرفية بـ Emirates NBD (750 موظفاً) وUAB (رئيس الصيرفة الإسلامية والتجزئة).",
+      "خبرة 30 عاماً تشمل قيادة 750+ كادراً في Emirates NBD و10 سنوات في UAB، مع إتقان الامتثال والتراخيص والتتبع المالي.",
 
-    dom4_title: "الضيافة الفاخرة والوجهات",
+    dom4_title: "الإدارة المؤسسية والعلاقات الحكومية",
     dom4_desc:
-      "جذور قيادية في فندق المتروبوليتان وصولاً لهندسة المجمعات السكنية والفندقية الفاخرة.",
+      "من العلاقات الحكومية في فندق المتروبوليتان إلى تأهيل الموردين والتوثيق والاتصال المؤسسي في منازل وkydzzo.",
 
     // National Hub
     eyebrow_hub: "الوحدة الوطنية",
     hub_title_prefix: "الوحدة الوطنية",
     hub_title_suffix: "الإماراتية",
     hub_text:
-      "في PSI، يربط د. أحمد راشد المستثمرين الإماراتيين والمكاتب العائلية ورؤوس الأموال العالمية مباشرة مع كبار مطوري الدولة.",
-    hub_p1: "استشارات مباشرة للعائلات الإماراتية والمؤسسات الوطنية.",
-    hub_p2: "استقبال وإرشاد الوفود الاستثمارية الدولية في سوق الإمارات.",
-    hub_p3: "حضور قيادي فاعل في مبادرات التوطين والقمم العقارية.",
+      "في PSI، يربط د. أحمد راشد المنصات التنظيمية وكبار المطورين مع المستثمرين المحليين والدوليين بشفافية وكفاءة.",
+    hub_p1: "تنسيق التراخيص والتوثيق العقاري والصفقات المتوافقة مع الأنظمة.",
+    hub_p2: "تسهيل دخول المستثمرين المحليين والأجانب إلى سوق العقار الإماراتي.",
+    hub_p3: "تعزيز الشراكات بين القطاعين العام والخاص وكبار المطورين والوسطاء.",
     hub_box_title: "سجل إنجازات موثق",
-    hub_stat_1_val: "+28",
-    hub_stat_1_lbl: "عاماً من الثقة والريادة",
+    hub_stat_1_val: "+30",
+    hub_stat_1_lbl: "عاماً من الريادة في الإمارات",
     hub_stat_2_val: "الفئة الأولى",
-    hub_stat_2_lbl: "الشريك الاستراتيجي لكبار المطورين",
+    hub_stat_2_lbl: "شريك المطورين والمستثمرين",
 
     // Timeline (Exact LinkedIn Career Chronicles)
     eyebrow_timeline: "المحطات الاستراتيجية والمسيرة",
-    timeline_title_prefix: "مسيرة 28 عاماً من",
+    timeline_title_prefix: "مسيرة 30 عاماً من",
     timeline_title_suffix: "الريادة والانضباط التنفيذي",
     t1_period: "1990 — 1997",
     t1_role: "بكالوريوس طب وجراحة الفم والأسنان (Dentistry)",
@@ -480,7 +483,7 @@ const i18n = {
     contact_title_prefix: "تواصل",
     contact_title_suffix: "مباشر",
     contact_lead:
-      "تواصل مباشرة مع مكتب الدكتور أحمد راشد للاستشارات والشراكات.",
+      "للتواصل المباشر حول تنسيق الاستثمارات العقارية، شراكات المطورين، والاستشارات.",
     channel_hq_label: "المقرات",
     channel_hq_val: "دبي وأبوظبي، الإمارات",
     channel_linkedin_label: "لينكد إن",
@@ -497,7 +500,7 @@ const i18n = {
     drawer_verified: "قناة رسمية موثقة",
     badge_verified_network: "شبكة القيادة • LinkedIn",
     badge_verified_tag: "موثق",
-    footer_mandate: "مكتب د. أحمد راشد — العقارات، رأس المال والوحدة الوطنية",
+    footer_mandate: "مكتب د. أحمد راشد — العمليات العقارية، الاستثمار والوحدة الوطنية",
     footer_rights: "© 2026 د. أحمد راشد. جميع الحقوق محفوظة.",
     footer_privacy: "الخصوصية والبروتوكول",
     footer_return_top: "↑ للأعلى",
@@ -511,7 +514,7 @@ const i18n = {
     modal_book_quote:
       "«المشترون لا يبوحون بكل ما يفكرون به. النخبة وحدهم يقرؤون الشفرة.»",
     modal_book_desc:
-      "خلاصة 28+ عاماً من المفاوضات والصفقات الكبرى في العقارات والبنوك؛ يكشف د. أحمد راشد الإطار النفسي الذي يحسم قرارات الملايين.",
+      "خلاصة 30+ عاماً من المفاوضات والصفقات الكبرى في العقارات والبنوك؛ يكشف د. أحمد راشد الإطار النفسي الذي يحسم قرارات الملايين.",
     modal_codes_title: "الشيفرات الخمس:",
     modal_c1: "فهم عقلية المشتري",
     modal_c2: "تفكيك الاعتراضات الخفية",
@@ -522,13 +525,13 @@ const i18n = {
     // Dossier Modal
     dossier_badge: "السيرة التنفيذية",
     dossier_subtitle:
-      "مدير تنفيذي أول | رئيس الوحدة الوطنية | مستشار استراتيجي",
+      "رئيس الوحدة الوطنية في PSI | استراتيجي العمليات العقارية والاستثمار",
     dossier_p1:
-      "بخبرة تتجاوز 28 عاماً في العقارات والأصول السيادية والبنوك والضيافة، يُعد د. أحمد راشد مرجعاً استراتيجياً في تنمية الأسواق وصفقات النخبة بالإمارات.",
+      "بخبرة تتجاوز 30 عاماً في العمليات العقارية، تنسيق الاستثمارات، البنوك، والإدارة المؤسسية في الإمارات، يجمع د. أحمد راشد بين القطاعين العام والخاص والمطورين والمستثمرين العالميين.",
     dossier_p2:
-      "حاصل على بكالوريوس طب وجراحة الأسنان من جامعة كارول دافيلا (بوخارست، 1990–1997)، وتدرج في قيادة العلاقات الحكومية بفندق المتروبوليتان (1998–2001)، ومبيعات المجموعة في Emirates NBD (2001–2006، قيادة 750 موظفاً)، وشركة منازل (2007–2009)، والمدير العام للمبيعات في بلووم العقارية (2009–2010، مشاريع +2 مليار درهم)، وعقد كامل في البنك العربي المتحد (2013–2022)، ثم Roads Link وkydzzo (2022–2024).",
+      "حاصل على بكالوريوس طب وجراحة الأسنان من جامعة كارول دافيلا (بوخارست، 1990–1997)، وتدرج في العلاقات الحكومية بفندق المتروبوليتان (1998–2001)، ومبيعات المجموعة في Emirates NBD (2001–2006، 750+ موظفاً)، ومنازل (2007–2009)، والمدير العام للمبيعات في بلووم العقارية (2009–2010، مشاريع +2 مليار درهم)، و10 سنوات في البنك العربي المتحد (2013–2022)، ثم Roads Link وkydzzo (2022–2024).",
     dossier_p3:
-      "يشغل حالياً منصب رئيس الوحدة الوطنية في PSI، ليربط العائلات الإماراتية ورؤوس الأموال العالمية مع إعمار، الدار، نخيل، شوبا، وبن غاطي.",
+      "يشغل حالياً منصب رئيس الوحدة الوطنية في PSI، لتعزيز ثقة المستثمرين عبر صفقات موثقة، حوكمة KYC والتراخيص، وتحالفات استراتيجية مع إعمار، الدار، نخيل، شوبا، وبن غاطي.",
     btn_request_cv: "طلب السيرة الكاملة",
     ph_name: "الاسم الكامل",
     ph_phone: "+971 50 000 0000",
@@ -614,15 +617,16 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Header Scroll Effect
+  // Header Scroll Effect (throttled state flip to prevent scroll jank)
   const header = document.querySelector(".site-header");
+  let isHeaderScrolled = false;
   window.addEventListener(
     "scroll",
     () => {
-      if (window.scrollY > 40) {
-        header.classList.add("scrolled");
-      } else {
-        header.classList.remove("scrolled");
+      const shouldScroll = window.scrollY > 40;
+      if (shouldScroll !== isHeaderScrolled) {
+        isHeaderScrolled = shouldScroll;
+        header.classList.toggle("scrolled", shouldScroll);
       }
     },
     { passive: true },
