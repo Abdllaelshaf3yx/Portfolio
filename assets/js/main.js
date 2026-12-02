@@ -14,6 +14,7 @@ const i18n = {
     drawer_nav_book: "BUYER CODE (Book)",
     nav_journey: "Journey",
     nav_gallery: "Evidence",
+    nav_workplace: "Track Record",
     nav_contact: "Contact",
     nav_menu_btn: "Menu",
     btn_inquiries: "Inquire",
@@ -218,6 +219,21 @@ const i18n = {
     gal6_title: "PSI Emirati Unit Command",
     gal6_desc: "Directing national advisory desks and VIP portfolios at PSI.",
 
+    // Workplace Achievements Tabs & Header
+    eyebrow_workplace: "Workplace Track Record",
+    wp_title_prefix: "Achievements Across",
+    wp_title_suffix: "Every Mandate",
+    wp_lead:
+      "Select any institution from Dr. Ahmed Rashid’s 30-year career to preview his workplace environment and key achievements.",
+    wp_tab_psi: "PSI National Hub",
+    wp_tab_kydzzo: "kydzzo",
+    wp_tab_roadslink: "Roads Link",
+    wp_tab_uab: "United Arab Bank",
+    wp_tab_bloom: "Bloom Properties",
+    wp_tab_manazel: "Manazel®",
+    wp_tab_enbd: "Emirates NBD",
+    wp_tab_metropolitan: "The Metropolitan",
+
     // Contact
     eyebrow_contact: "Executive Office",
     contact_title_prefix: "Get in",
@@ -286,6 +302,7 @@ const i18n = {
     drawer_nav_book: "كتاب شفرة المشتري",
     nav_journey: "المسيرة التنفيذية",
     nav_gallery: "معرض الإنجازات",
+    nav_workplace: "سجل العمل",
     nav_contact: "المكتب التنفيذي",
     nav_menu_btn: "القائمة",
     btn_inquiries: "تواصل رسمي",
@@ -478,6 +495,21 @@ const i18n = {
     gal6_title: "المقر الرئيسي للوحدة الوطنية • PSI",
     gal6_desc: "إدارة العمليات الاستراتيجية ومحافظ كبار المستثمرين في PSI.",
 
+    // Workplace Achievements Tabs & Header
+    eyebrow_workplace: "السجل التنفيذي في بيئة العمل",
+    wp_title_prefix: "الإنجازات في",
+    wp_title_suffix: "كل محطة عمل",
+    wp_lead:
+      "اختر أي مؤسسة من مسيرة الدكتور أحمد راشد الممتدة لـ 30 عاماً لاستعراض بيئة العمل وأبرز الإنجازات.",
+    wp_tab_psi: "PSI الوحدة الوطنية",
+    wp_tab_kydzzo: "kydzzo",
+    wp_tab_roadslink: "Roads Link",
+    wp_tab_uab: "البنك العربي المتحد",
+    wp_tab_bloom: "بلووم العقارية",
+    wp_tab_manazel: "منازل",
+    wp_tab_enbd: "Emirates NBD",
+    wp_tab_metropolitan: "المتروبوليتان",
+
     // Contact
     eyebrow_contact: "المكتب التنفيذي",
     contact_title_prefix: "تواصل",
@@ -571,6 +603,314 @@ function setLanguage(lang) {
   if (toggleBtn) {
     toggleBtn.innerHTML = lang === "en" ? "العربية" : "English";
   }
+
+  if (typeof renderWorkplace === "function") {
+    renderWorkplace(activeWorkplaceKey);
+  }
+}
+
+// ==========================================================================
+// Workplace Achievements Data (8 Career Institutions • Placeholder / Lorem)
+// ==========================================================================
+let activeWorkplaceKey = "psi";
+
+const workplaceData = {
+  psi: {
+    image: "assets/images/executive-desk.jpg",
+    en: {
+      photoTag: "Nov 2024 — Present • Workplace",
+      photoTitle: "Property Shop Investment (PSI) — National Hub Desk",
+      period: "Nov 2024 — Present",
+      role: "Head of PSI National Hub",
+      summary:
+        "Directing the Emirati Unit & National Hub—connecting UAE families, regulatory platforms, and global investors with Emaar, Aldar, Nakheel, Sobha, and Binghatti.",
+      cards: [
+        { metric: "Tier 1", title: "Developer Partnerships", desc: "Coordinating primary, resale, and leasing launches with top UAE master developers." },
+        { metric: "100%", title: "KYC & Licensing Rigor", desc: "Ensuring compliant property documentation, vendor onboarding, and financial tracking." },
+        { metric: "360°", title: "Investor Coordination", desc: "Facilitating local family offices and international capital into transparent UAE deals." },
+        { metric: "UAE", title: "Public-Private Bridge", desc: "Representing PSI across government platforms, NAFIS initiatives, and industry summits." },
+      ],
+    },
+    ar: {
+      photoTag: "نوفمبر 2024 — حتى الآن • مقر العمل",
+      photoTitle: "بروبرتي شوب للاستثمار (PSI) — مكتب الوحدة الوطنية",
+      period: "نوفمبر 2024 — حتى الآن",
+      role: "رئيس الوحدة الوطنية — PSI",
+      summary:
+        "قيادة الوحدة الوطنية في PSI لربط العائلات الإماراتية والمنصات التنظيمية والمستثمرين العالميين مع إعمار والدار ونخيل وشوبا وبن غاطي.",
+      cards: [
+        { metric: "الفئة الأولى", title: "تحالفات المطورين", desc: "تنسيق صفقات البيع الأولي وإعادة البيع والتأجير مع كبار مطوري الدولة." },
+        { metric: "100%", title: "حوكمة KYC والتراخيص", desc: "ضمان توافق التوثيق العقاري وتأهيل الموردين والرقابة المالية للصفقات." },
+        { metric: "360°", title: "تنسيق المستثمرين", desc: "تسهيل دخول المكاتب العائلية ورؤوس الأموال الدولية لفرص عقارية موثوقة." },
+        { metric: "الإمارات", title: "جسر القطاعين", desc: "تمثيل المنصة في المبادرات الوطنية وبرامج التوطين والقمم العقارية." },
+      ],
+    },
+  },
+  kydzzo: {
+    image: "assets/images/psi-office-trio.jpg",
+    en: {
+      photoTag: "Nov 2023 — Nov 2024 • Workplace",
+      photoTitle: "kydzzo — Corporate Communications Office",
+      period: "Nov 2023 — Nov 2024",
+      role: "Chief Corporate Communication Officer",
+      summary:
+        "Directed enterprise-wide corporate communications, strategic stakeholder governance, and executive brand positioning across the UAE market.",
+      cards: [
+        { metric: "360°", title: "Corporate Communications", desc: "Built unified institutional messaging across executive leadership and external partners." },
+        { metric: "UAE", title: "Stakeholder Alignment", desc: "Strengthened cross-functional collaboration and partner relationships across the region." },
+        { metric: "Brand", title: "Market Positioning", desc: "Elevated brand equity and executive presence across key commercial channels." },
+        { metric: "100%", title: "Operational Oversight", desc: "Aligned communication workflows with corporate administration and business goals." },
+      ],
+    },
+    ar: {
+      photoTag: "نوفمبر 2023 — نوفمبر 2024 • مقر العمل",
+      photoTitle: "kydzzo — مكتب الاتصال المؤسسي",
+      period: "نوفمبر 2023 — نوفمبر 2024",
+      role: "المسؤول الأول للاتصال المؤسسي",
+      summary:
+        "قيادة منظومة الاتصال المؤسسي، وحوكمة العلاقات مع الشركاء، وتعزيز الحضور القيادي للعلامة التجارية في السوق الإماراتي.",
+      cards: [
+        { metric: "360°", title: "الاتصال المؤسسي", desc: "بناء رسائل مؤسسية موحدة تربط الإدارة التنفيذية بالشركاء الخارجيين." },
+        { metric: "الإمارات", title: "مواءمة الشركاء", desc: "تعزيز التنسيق بين الإدارات وبناء شراكات استراتيجية مستدامة." },
+        { metric: "الهوية", title: "التموضع القيادي", desc: "رفع القيمة السوقية للعلامة التجارية وحضورها في القنوات الرسمية." },
+        { metric: "100%", title: "الإدارة المؤسسية", desc: "مواءمة عمليات الاتصال مع الحوكمة والأهداف التجارية للشركة." },
+      ],
+    },
+  },
+  roadslink: {
+    image: "assets/images/gallery-4.jpg",
+    en: {
+      photoTag: "Feb 2022 — Nov 2024 • Workplace",
+      photoTitle: "Roads Link — Sales & Business Development",
+      period: "Feb 2022 — Nov 2024",
+      role: "Head of Sales & Business Development",
+      summary:
+        "Led commercial sales strategy, client acquisition, pricing & margin modeling, and sales leadership training across the UAE.",
+      cards: [
+        { metric: "B2B", title: "Strategic Sales Plans", desc: "Designed and executed commercial roadmaps that hit key revenue targets." },
+        { metric: "Team", title: "Sales Training Academy", desc: "Established structured training programs to onboard and scale sales talent." },
+        { metric: "ROI", title: "Pricing & Profit Analysis", desc: "Evaluated costs, competition, and demand to optimize selling prices and margins." },
+        { metric: "100%", title: "Clientele Partnerships", desc: "Conducted executive reviews with client managers to sustain long-term loyalty." },
+      ],
+    },
+    ar: {
+      photoTag: "فبراير 2022 — نوفمبر 2024 • مقر العمل",
+      photoTitle: "Roads Link — إدارة المبيعات وتطوير الأعمال",
+      period: "فبراير 2022 — نوفمبر 2024",
+      role: "رئيس المبيعات وتطوير الأعمال",
+      summary:
+        "قيادة خطط المبيعات وتطوير الأعمال، وبناء شراكات الشركات، وتدريب الكوادر البيعية، وتحليل التسعير والربحية في الإمارات.",
+      cards: [
+        { metric: "B2B", title: "خطط المبيعات الاستراتيجية", desc: "تصميم وتنفيذ خطط تجارية متكاملة لتحقيق المستهدفات البيعية." },
+        { metric: "الكوادر", title: "برامج تدريب وتأهيل", desc: "تأسيس منظومة تدريب احترافية لتأهيل الكوادر البيعية الجديدة." },
+        { metric: "العائد", title: "دراسة التسعير والربحية", desc: "تحليل التكاليف والمنافسة والطلب لتحديد الأسعار وتعظيم الهوامش." },
+        { metric: "100%", title: "شراكات العملاء", desc: "اجتماعات دورية مع مديري الشركات الشريكة لضمان استدامة الولاء." },
+      ],
+    },
+  },
+  uab: {
+    image: "assets/images/gallery-1.jpg",
+    en: {
+      photoTag: "Jan 2013 — Dec 2022 • Workplace",
+      photoTitle: "United Arab Bank (UAB) — Executive Banking",
+      period: "2013 — 2022 · 10 Years",
+      role: "Head of Retail Sales, SADARA Wealth & Islamic Banking",
+      summary:
+        "Spent a decade directing Islamic Banking strategy and leading 50+ staff & 3 regional heads across Retail Sales, SADARA Wealth, Credit, and Treasury.",
+      cards: [
+        { metric: "10 Yrs", title: "Executive Banking Tenure", desc: "Directed both Islamic Banking growth (2013–2016) and Retail Sales (2016–2022)." },
+        { metric: "50+", title: "Regional Sales Command", desc: "Led 50 banking staff including 3 Regional Area Heads with strict compliance." },
+        { metric: "SADARA", title: "Wealth & Book Retention", desc: "Protected P&L, balanced retail book size, and grew affluent client portfolios." },
+        { metric: "Shariah", title: "Islamic Banking Strategy", desc: "Launched Shariah-compliant initiatives with advisors, regulators, and partners." },
+      ],
+    },
+    ar: {
+      photoTag: "يناير 2013 — ديسمبر 2022 • مقر العمل",
+      photoTitle: "البنك العربي المتحد (UAB) — القيادة المصرفية",
+      period: "2013 — 2022 · 10 سنوات",
+      role: "رئيس مبيعات التجزئة وثروات صدارة والصيرفة الإسلامية",
+      summary:
+        "عقد كامل في قيادة استراتيجية الصيرفة الإسلامية وإدارة 50+ كادراً و3 رؤساء مناطق إقليمية عبر ثروات صدارة والائتمان والخزينة.",
+      cards: [
+        { metric: "10 سنوات", title: "قيادة مصرفية متواصلة", desc: "توجيه الصيرفة الإسلامية (2013–2016) ثم مبيعات التجزئة (2016–2022)." },
+        { metric: "+50", title: "قيادة الفرق الإقليمية", desc: "إدارة 50 موظفاً و3 رؤساء مناطق مع التزام كامل بالضوابط المصرفية." },
+        { metric: "صدارة", title: "إدارة الثروات والربحية", desc: "تنمية محافظ كبار العملاء وحماية الربحية وميزانية محفظة التجزئة." },
+        { metric: "إسلامية", title: "تطوير الصيرفة الإسلامية", desc: "إطلاق مبادرات متوافقة مع الشريعة بالتنسيق مع الهيئات والشركاء." },
+      ],
+    },
+  },
+  bloom: {
+    image: "assets/images/gallery-5.jpg",
+    en: {
+      photoTag: "Jan 2009 — Dec 2010 • Workplace",
+      photoTitle: "Bloom Properties — General Management",
+      period: "Jan 2009 — Dec 2010 · 2 Years",
+      role: "General Manager Sales",
+      summary:
+        "Commanded over AED 2 Billion worth of global master developments—shaping regional sales strategies, profit targets, and new market expansion.",
+      cards: [
+        { metric: "AED 2B+", title: "Global Project Portfolio", desc: "Directed sales operations across AED 2B+ in landmark Bloom developments." },
+        { metric: "Global", title: "Regional Expansion", desc: "Identified and unlocked local, regional, and international buyer markets." },
+        { metric: "100%", title: "Strategy & Profit Targets", desc: "Delivered sales tactics and revenue plans across all designated asset classes." },
+        { metric: "Exec", title: "Department Command", desc: "Oversaw full sales department operations, governance, and broker channels." },
+      ],
+    },
+    ar: {
+      photoTag: "يناير 2009 — ديسمبر 2010 • مقر العمل",
+      photoTitle: "بلووم العقارية — الإدارة العامة للمبيعات",
+      period: "يناير 2009 — ديسمبر 2010 · سنتان",
+      role: "المدير العام للمبيعات",
+      summary:
+        "إدارة محفظة مشاريع عالمية تجاوزت قيمتها 2 مليار درهم في بلووم العقارية، وقيادة خطط التوسع ومستهدفات الأرباح.",
+      cards: [
+        { metric: "+2 مليار", title: "محفظة مشاريع كبرى", desc: "قيادة مبيعات مشاريع تطويرية بقيمة تتجاوز ملياري درهم إماراتي." },
+        { metric: "عالمي", title: "التوسع في الأسواق", desc: "رصد وفتح فرص استثمارية وبيعية محلياً وإقليمياً ودولياً." },
+        { metric: "100%", title: "مستهدفات الربحية", desc: "تطوير خطط وتكتيكات المبيعات وتحقيق العوائد المالية المستهدفة." },
+        { metric: "تنفيذي", title: "إدارة قطاع المبيعات", desc: "الإشراف الكامل على عمليات فريق المبيعات وشبكات الوساطة." },
+      ],
+    },
+  },
+  manazel: {
+    image: "assets/images/gallery-3.jpg",
+    en: {
+      photoTag: "Jan 2007 — Dec 2009 • Workplace",
+      photoTitle: "Manazel® — Corporate & Masterplan Sales",
+      period: "Jan 2007 — Dec 2009 · 3 Years",
+      role: "Chief Corporate Communication Officer",
+      summary:
+        "Drove sales and marketing for full Manazel master projects—building financial estate master plans, budgets, and external investment inflows.",
+      cards: [
+        { metric: "100%", title: "Full Project Sell-Through", desc: "Drove sales and marketing teams to sell out entire launched developments." },
+        { metric: "FDI", title: "External Investment", desc: "Located and attracted external capital for master development growth." },
+        { metric: "Master", title: "Financial Estate Plans", desc: "Transformed business plans into structured financial budgets and forecasts." },
+        { metric: "C-Suite", title: "Pricing & Strategy Sync", desc: "Partnered with COO and Marketing on pricing, product, and deal closing." },
+      ],
+    },
+    ar: {
+      photoTag: "يناير 2007 — ديسمبر 2009 • مقر العمل",
+      photoTitle: "منازل العقارية — الاتصال المؤسسي والمشاريع",
+      period: "يناير 2007 — ديسمبر 2009 · 3 سنوات",
+      role: "المسؤول الأول للاتصال المؤسسي",
+      summary:
+        "قيادة فرق المبيعات والتسويق لبيع مشاريع منازل بالكامل، وتطوير المخططات المالية الشاملة واستقطاب الاستثمارات الخارجية.",
+      cards: [
+        { metric: "100%", title: "بيع المشاريع بالكامل", desc: "توجيه فرق المبيعات والتسويق لتحقيق بيع كامل للمشاريع المطروحة." },
+        { metric: "استثمار", title: "استقطاب رؤوس الأموال", desc: "جذب استثمارات خارجية لدعم التوسع في المخططات الرئيسية." },
+        { metric: "مخططات", title: "الخطط المالية الشاملة", desc: "تحويل خطط الأعمال الاستراتيجية إلى ميزانيات مالية دقيقة." },
+        { metric: "قيادي", title: "دعم حسم الصفقات", desc: "التنسيق المباشر مع الـ COO والتسويق في سياسات التسعير وإغلاق الصفقات." },
+      ],
+    },
+  },
+  enbd: {
+    image: "assets/images/dld-award-ceremony.jpg",
+    en: {
+      photoTag: "Jan 2001 — Dec 2006 • Workplace",
+      photoTitle: "Emirates NBD — Group Sales Headquarters",
+      period: "Jan 2001 — Dec 2006 · 6 Years",
+      role: "Head of Group Sales",
+      summary:
+        "Commanded a nationwide sales organization of 25 sales managers and ~750 personnel—driving brand planning, business development, and revenue.",
+      cards: [
+        { metric: "750+", title: "Nationwide Workforce", desc: "Directed ~750 sales professionals across the UAE banking network." },
+        { metric: "25", title: "Sales Managers Led", desc: "Managed and mentored 25 sales managers to hit group revenue targets." },
+        { metric: "UAE", title: "Brand & Revenue Drive", desc: "Formulated marketing and business development strategies at scale." },
+        { metric: "100%", title: "Policy & Execution", desc: "Trained account managers and coordinated seamlessly across bank divisions." },
+      ],
+    },
+    ar: {
+      photoTag: "يناير 2001 — ديسمبر 2006 • مقر العمل",
+      photoTitle: "بنك الإمارات دبي الوطني — مبيعات المجموعة",
+      period: "يناير 2001 — ديسمبر 2006 · 6 سنوات",
+      role: "رئيس مبيعات المجموعة",
+      summary:
+        "قيادة منظومة مبيعات وطنية ضمت 25 مديراً ونحو 750 موظفاً في بنك الإمارات دبي الوطني، وصياغة خطط التسويق ونمو الإيرادات.",
+      cards: [
+        { metric: "+750", title: "قيادة كوادر وطنية", desc: "إدارة فريق ضخم يضم نحو 750 موظف مبيعات على مستوى الدولة." },
+        { metric: "25", title: "مدير مبيعات", desc: "توجيه وإشراف مباشر على 25 مدير مبيعات لتحقيق مستهدفات المجموعة." },
+        { metric: "الإمارات", title: "تطوير الأعمال والعلامة", desc: "صياغة استراتيجيات التسويق وتطوير الأعمال لتعظيم الإيرادات." },
+        { metric: "100%", title: "تدريب وحوكمة", desc: "تأهيل مديري الحسابات وضمان التنسيق الاحترافي مع كافة الإدارات." },
+      ],
+    },
+  },
+  metropolitan: {
+    image: "assets/images/gallery-6.jpg",
+    en: {
+      photoTag: "Jan 1998 — Dec 2001 • Workplace",
+      photoTitle: "The Metropolitan Hotel — Corporate & Gov Desk",
+      period: "Jan 1998 — Dec 2001 · 4 Years",
+      role: "Sales Manager",
+      summary:
+        "Built foundational UAE government and semi-government relationships—managing budgeting, institutional accounts, and high-profile official events.",
+      cards: [
+        { metric: "Gov", title: "Ministry & Semi-Gov", desc: "Conducted direct outreach across UAE government and semi-government entities." },
+        { metric: "VIP", title: "Official Banqueting", desc: "Secured high-profile official receptions and government hospitality events." },
+        { metric: "100%", title: "Budget & Revenue", desc: "Managed departmental budgeting, promotions, and account revenue growth." },
+        { metric: "CRM", title: "Institutional Database", desc: "Built and maintained a high-trust client database with strict service ethics." },
+      ],
+    },
+    ar: {
+      photoTag: "يناير 1998 — ديسمبر 2001 • مقر العمل",
+      photoTitle: "فندق المتروبوليتان — المبيعات والعلاقات الحكومية",
+      period: "يناير 1998 — ديسمبر 2001 · 4 سنوات",
+      role: "مدير المبيعات",
+      summary:
+        "بناء علاقات مؤسسية راسخة مع الدوائر الحكومية وشبه الحكومية في الإمارات، وإدارة الميزانيات والحسابات والفعاليات الرسمية.",
+      cards: [
+        { metric: "حكومي", title: "الجهات الحكومية", desc: "تواصل وزيارات مباشرة للوزارات والدوائر الحكومية وشبه الحكومية." },
+        { metric: "VIP", title: "الفعاليات الرسمية", desc: "استقطاب وتنظيم الفعاليات والاحتفالات الرسمية للجهات الحكومية." },
+        { metric: "100%", title: "الميزانيات والإيرادات", desc: "إدارة الميزانيات والترويج وتنمية عوائد الحسابات الجديدة والحالية." },
+        { metric: "CRM", title: "قاعدة بيانات موثوقة", desc: "تأسيس وإدارة قاعدة بيانات عملاء بأعلى أخلاقيات ومعايير الخدمة." },
+      ],
+    },
+  },
+};
+
+function renderWorkplace(key) {
+  const entry = workplaceData[key];
+  if (!entry) return;
+  activeWorkplaceKey = key;
+
+  const langData = entry[currentLang] || entry.en;
+  const imgEl = document.getElementById("wpPhotoImg");
+  const tagEl = document.getElementById("wpPhotoTag");
+  const titleEl = document.getElementById("wpPhotoTitle");
+  const metaEl = document.getElementById("wpCompanyMeta");
+  const roleEl = document.getElementById("wpRoleTitle");
+  const summaryEl = document.getElementById("wpSummaryText");
+  const gridEl = document.getElementById("wpCardsGrid");
+
+  if (imgEl && imgEl.getAttribute("src") !== entry.image) {
+    imgEl.setAttribute("src", entry.image);
+    imgEl.setAttribute("alt", langData.photoTitle);
+  }
+  if (tagEl) tagEl.textContent = langData.photoTag;
+  if (titleEl) titleEl.textContent = langData.photoTitle;
+  if (metaEl) metaEl.textContent = langData.period;
+  if (roleEl) roleEl.textContent = langData.role;
+  if (summaryEl) summaryEl.textContent = langData.summary;
+
+  if (gridEl) {
+    gridEl.innerHTML = langData.cards
+      .map(
+        (card, idx) => `
+        <div class="wp-achievement-card">
+          <div class="wp-card-top">
+            <span class="wp-card-num">0${idx + 1}</span>
+            <span class="wp-card-metric">${card.metric}</span>
+          </div>
+          <h3 class="wp-card-title">${card.title}</h3>
+          <p class="wp-card-desc">${card.desc}</p>
+        </div>
+      `,
+      )
+      .join("");
+  }
+
+  document.querySelectorAll("#workplaceTabs .wp-tab").forEach((btn) => {
+    const isSelected = btn.getAttribute("data-wp") === key;
+    btn.classList.toggle("active", isSelected);
+    btn.setAttribute("aria-selected", isSelected ? "true" : "false");
+  });
 }
 
 // Counter animation
@@ -875,4 +1215,16 @@ document.addEventListener("DOMContentLoaded", () => {
       document.documentElement.classList.remove("drawer-open");
     }
   });
+
+  // Workplace Tabs Switcher
+  const wpTabs = document.getElementById("workplaceTabs");
+  if (wpTabs) {
+    wpTabs.addEventListener("click", (e) => {
+      const btn = e.target.closest(".wp-tab");
+      if (!btn) return;
+      const key = btn.getAttribute("data-wp");
+      if (key) renderWorkplace(key);
+    });
+    renderWorkplace(activeWorkplaceKey);
+  }
 });

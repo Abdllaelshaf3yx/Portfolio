@@ -152,6 +152,14 @@
                 >Impact Gallery</a
               >
             </li>
+            <li>
+              <a
+                href="#workplace-impact"
+                class="nav-link"
+                data-i18n="nav_workplace"
+                >Track Record</a
+              >
+            </li>
           </ul>
 
           <!-- Header Actions: Language, Contact & Luxury Drawer (Right) -->
@@ -300,8 +308,14 @@
               >
             </li>
             <li>
-              <a href="#contact" class="drawer-link"
+              <a href="#workplace-impact" class="drawer-link"
                 ><span class="num">07</span>
+                <span data-i18n="nav_workplace">Track Record</span></a
+              >
+            </li>
+            <li>
+              <a href="#contact" class="drawer-link"
+                ><span class="num">08</span>
                 <span data-i18n="nav_contact"
                   >Executive Office & Advisory</span
                 ></a
@@ -1168,6 +1182,164 @@
                 Directing the Emirati Unit at Property Shop Investment, steering
                 national advisory teams and sovereign transactions.
               </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+       Workplace Achievements Across Career (Interactive Multi-Workplace)
+       ======================================================================== -->
+    <section class="workplace-section" id="workplace-impact">
+      <div class="container">
+        <div class="workplace-header">
+          <span class="eyebrow" data-i18n="eyebrow_workplace"
+            >Workplace Track Record</span
+          >
+          <h2 class="section-title">
+            <span data-i18n="wp_title_prefix">Achievements Across</span>
+            <em data-i18n="wp_title_suffix">Every Mandate</em>
+          </h2>
+          <p class="section-lead" data-i18n="wp_lead">
+            Select any institution from Dr. Ahmed Rashid’s 30-year career to
+            preview his workplace environment and key achievements.
+          </p>
+        </div>
+
+        <!-- Workplace Selector Tabs -->
+        <div
+          class="workplace-tabs"
+          id="workplaceTabs"
+          role="tablist"
+          aria-label="Career Workplaces"
+        >
+          <button
+            type="button"
+            class="wp-tab active"
+            data-wp="psi"
+            role="tab"
+            aria-selected="true"
+            data-i18n="wp_tab_psi"
+          >
+            PSI National Hub
+          </button>
+          <button
+            type="button"
+            class="wp-tab"
+            data-wp="kydzzo"
+            role="tab"
+            aria-selected="false"
+            data-i18n="wp_tab_kydzzo"
+          >
+            kydzzo
+          </button>
+          <button
+            type="button"
+            class="wp-tab"
+            data-wp="roadslink"
+            role="tab"
+            aria-selected="false"
+            data-i18n="wp_tab_roadslink"
+          >
+            Roads Link
+          </button>
+          <button
+            type="button"
+            class="wp-tab"
+            data-wp="uab"
+            role="tab"
+            aria-selected="false"
+            data-i18n="wp_tab_uab"
+          >
+            United Arab Bank
+          </button>
+          <button
+            type="button"
+            class="wp-tab"
+            data-wp="bloom"
+            role="tab"
+            aria-selected="false"
+            data-i18n="wp_tab_bloom"
+          >
+            Bloom Properties
+          </button>
+          <button
+            type="button"
+            class="wp-tab"
+            data-wp="manazel"
+            role="tab"
+            aria-selected="false"
+            data-i18n="wp_tab_manazel"
+          >
+            Manazel®
+          </button>
+          <button
+            type="button"
+            class="wp-tab"
+            data-wp="enbd"
+            role="tab"
+            aria-selected="false"
+            data-i18n="wp_tab_enbd"
+          >
+            Emirates NBD
+          </button>
+          <button
+            type="button"
+            class="wp-tab"
+            data-wp="metropolitan"
+            role="tab"
+            aria-selected="false"
+            data-i18n="wp_tab_metropolitan"
+          >
+            The Metropolitan
+          </button>
+        </div>
+
+        <!-- Dynamic Workplace Spotlight -->
+        <div class="workplace-grid" id="workplaceSpotlight">
+          <!-- Workplace Photo Column -->
+          <div class="workplace-visual-col">
+            <div class="workplace-frame">
+              <img
+                id="wpPhotoImg"
+                src="assets/images/executive-desk.jpg"
+                alt="Dr. Ahmed Rashid at his executive workplace"
+                class="workplace-img"
+                width="1024"
+                height="768"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="workplace-caption-bar">
+                <span class="workplace-cap-tag" id="wpPhotoTag"
+                  >2024 — Present &bull; On-Site</span
+                >
+                <p class="workplace-cap-title" id="wpPhotoTitle">
+                  Property Shop Investment (PSI) &mdash; National Hub
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Achievements Editorial Column -->
+          <div class="workplace-content-col">
+            <div class="wp-role-header">
+              <span class="wp-period-pill" id="wpCompanyMeta"
+                >Nov 2024 — Present</span
+              >
+              <h3 class="wp-role-heading font-serif" id="wpRoleTitle">
+                Head of PSI National Hub
+              </h3>
+              <p class="wp-role-summary" id="wpSummaryText">
+                Leading the Emirati Unit &amp; National Hub at PSI—connecting UAE
+                families, regulatory platforms, and global investors with top
+                tier-1 developers.
+              </p>
+            </div>
+
+            <div class="workplace-cards-grid" id="wpCardsGrid">
+              <!-- Populated dynamically by main.js -->
             </div>
           </div>
         </div>
