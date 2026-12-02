@@ -233,6 +233,7 @@ const i18n = {
     wp_tab_manazel: "Manazel®",
     wp_tab_enbd: "Emirates NBD",
     wp_tab_metropolitan: "The Metropolitan",
+    wp_mobile_select_lbl: "Select Institution",
 
     // Contact
     eyebrow_contact: "Executive Office",
@@ -509,6 +510,7 @@ const i18n = {
     wp_tab_manazel: "منازل",
     wp_tab_enbd: "Emirates NBD",
     wp_tab_metropolitan: "المتروبوليتان",
+    wp_mobile_select_lbl: "اختر جهة العمل",
 
     // Contact
     eyebrow_contact: "المكتب التنفيذي",
@@ -911,6 +913,11 @@ function renderWorkplace(key) {
     btn.classList.toggle("active", isSelected);
     btn.setAttribute("aria-selected", isSelected ? "true" : "false");
   });
+
+  const mobileSelect = document.getElementById("wpMobileSelect");
+  if (mobileSelect && mobileSelect.value !== key) {
+    mobileSelect.value = key;
+  }
 }
 
 // Counter animation
@@ -1216,8 +1223,9 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  // Workplace Tabs Switcher
+  // Workplace Tabs Switcher + Mobile Select
   const wpTabs = document.getElementById("workplaceTabs");
+  const wpMobileSelect = document.getElementById("wpMobileSelect");
   if (wpTabs) {
     wpTabs.addEventListener("click", (e) => {
       const btn = e.target.closest(".wp-tab");
@@ -1226,5 +1234,10 @@ document.addEventListener("DOMContentLoaded", () => {
       if (key) renderWorkplace(key);
     });
     renderWorkplace(activeWorkplaceKey);
+  }
+  if (wpMobileSelect) {
+    wpMobileSelect.addEventListener("change", (e) => {
+      if (e.target.value) renderWorkplace(e.target.value);
+    });
   }
 });
